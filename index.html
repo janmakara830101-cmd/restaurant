@@ -1,0 +1,34 @@
+Act as an expert Full-Stack Web Developer and UI/UX Designer. Create a modern, interactive, and highly responsive Web Application for a late-night food stall specializing in appetizers/drinking food (គ្រឿងក្លែម) and various beverages. The shop operates from evening until 5:00 AM.
+
+Please implement the following design and technical requirements:
+
+1. UI/UX Design, Aesthetic & Language:
+- Language: Dual-language support (Khmer and English) with a toggle button at the top header.
+- Theme: Cozy, vibrant late-night/street food vibes. Use a "Dark Mode" by default with warm neon accents (amber, orange, or deep red) to evoke appetite and a nightlife feel.
+- Animations: Smooth, lively micro-interactions (e.g., hover effects on food items, subtle glowing animations for signature dishes, floating bubbles for beverages, and smooth transitions when adding items to the cart).
+- Landing Page Structure:
+  * Hero Section: Dynamic header showing the restaurant's active status. It should automatically display "Open Now" if the user's current time is between 5:00 PM and 5:00 AM, otherwise show "Closed (Viewing Menu Only)" and disable the checkout process during closed hours.
+  * Featured/Signature Dishes: A prominent, visually striking grid or carousel showing the best-selling "គ្រឿងក្លែម" at the very top.
+  * Categories Tab: Easy navigation for food categories (e.g., គ្រឿងក្លែម, ភេសជ្ជៈ, មុខម្ហូបកុម្ម៉ង់ភ្លាមៗ).
+
+2. Customization & Ordering System (Customer Side):
+- Food Customization: When a customer clicks on a dish, open a modal with options to customize:
+  * Spice levels (e.g., មិនហឹរ, ហឹរល្មម, ហឹរខ្លាំង / No Spicy, Medium, Very Spicy)
+  * Add-on preferences (e.g., ថែមសាច់, ថែមកន្លែ, etc.)
+- "Call Waiter" Feature (ហៅបុគ្គលិក): A floating button on the screen for dine-in customers to request services. When clicked, it opens a modal with options: "Request Ice (សុំទឹកកក)", "Call Staff (ហៅបុគ្គលិក)", "Request Bill (គិតលុយ)". This request must instantly alert the Admin Dashboard.
+- Interactive Shopping Cart showing real-time totals.
+- Checkout Form asking for Order Type:
+  * "Dine-in" (Option to input Table Number, or auto-fill it if a query parameter like `?table=3` is present in the URL for QR code scan convenience).
+  * "Takeaway" or "Delivery" (asking for Name, Phone Number, and Address/Location).
+- Payment Integration: Show a mockup KHQR/ABA payment code scan screen at the end of the checkout process.
+- Order Status Tracking: After placing an order, show a real-time progress tracker (e.g., "Received" -> "Preparing" -> "Ready/Out for Delivery").
+
+3. Secured Admin/Kitchen Dashboard & Real-Time Alerts:
+- Admin Protection: The Admin/Kitchen Dashboard must be protected by a simple password lock to prevent customers from accessing it.
+- Order and Request Management:
+  * An admin queue to receive and manage incoming food orders.
+  * A dedicated section or flashing banner for "Staff Calls/Requests" (e.g., "Table 3 requested: Ice!").
+- Real-Time Notifications: Integration of instant Notifications/Alerts (visually flashing or pop-ups) and a looping Alert Sound when a new order or a staff call is received. The sound should play continuously until the admin clicks "Accept" or "Clear".
+- Order Status Control: Admin can click buttons to update the status (e.g., "Mark as Preparing", "Mark as Ready"), which instantly updates the customer's tracking screen.
+
+Please write clean, modular code (using React/Next.js with Tailwind CSS or standard HTML/CSS/JavaScript with Firebase/Supabase for real-time order tracking) and ensure all texts/labels are fully translated based on the active language (Khmer/English).
